@@ -36,6 +36,18 @@
         html.w-mod-js:not(.w-mod-ix3) :is(.image-overlay, [data="animated-image"], [data="fade-in"], [data="fade-in-0.2"], [data="fade-in-0.3"], .heading-style-h2, [data="animated-title"], [data="fade-in-0.4"], .dropdown-border-line, .nav-menu-link, .text-style_label-caps, .heading-style-h1.text-style-allcaps, .overlay-left, .overlay-right, .overlay-nav-li, .menu-item, .overlay-bottom, .projects_card-dot.is-1, .projects_card-dot.is-2, .hero_heading, .hero_accent-box, .text-style-caps, .hero-text, .hero_description, .hero_bottom-row, .hero-image-ovrlay, .hero-image, .star-icon, .hero-animated-block, .section_about, .hero_heading.is-1, .hero_flex-row, .hero_info-row, .hero-image-block, .button-animated-circle, .cta_circle-button, .about_cta-arrow, .testimonials_card:nth-child(1), .testimonials_card:nth-child(2), .testimonials_card:nth-child(3), .projects-image-wrapper-img.projects-item-large-img, .blog-featured-card-img, .blog-sidebar-item-img, .services-image-wrapper-img.services-card-services-image, .process_step-line, .menu-text, .menu-num, .menu-icon, .service-cms-items:nth-child(1), .service-cms-items:nth-child(2), .service-cms-items:nth-child(3), .services_card) {
             visibility: hidden !important;
         }
+        @media screen and (min-width: 992px) and (max-height: 850px) {
+            .section_about {
+                padding-top: 60px !important;
+                padding-bottom: 60px !important;
+            }
+            .about-title {
+                margin-top: 15px !important;
+            }
+            .text-size-medium.margin-top-40px {
+                margin-top: 20px !important;
+            }
+        }
     </style><!--$-->
     <link href="https://fonts.googleapis.com" rel="preconnect" /><!--/$--><!--$-->
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous" /><!--/$-->
@@ -595,14 +607,13 @@
                                             srcset="https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30eb5087f9e379034336b3_UX%20Design-p-500.jpg 500w, https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30eb5087f9e379034336b3_UX%20Design-p-800.jpg 800w, https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30eb5087f9e379034336b3_UX%20Design.jpg 880w"
                                             class="services-image-wrapper-img services-card-services-image" /></a>
                                     <div class="services_card-info"><a href="/services/ux-design"
-                                            class="services_card-title">UX Design</a>
-                                        <p class="services_card-description">End-to-end design for complex digital
-                                            products, focusing on systematic usability and aesthetics.</p>
+                                            class="services_card-title">Frontend Architecture</a>
+                                        <p class="services_card-description">Building performant, responsive web applications with state-of-the-art framework architectures and clean code.</p>
                                     </div>
                                     <div class="services_card-link"><a data="fade-in-0.2" href="/services/ux-design"
                                             class="projects_card-link w-inline-block">
                                             <div class="projects_card-dot is-1"></div>
-                                            <p>Configure project</p>
+                                            <p>Configure system</p>
                                             <div class="projects_card-dot is-2"></div>
                                         </a></div>
                                 </div>
@@ -620,14 +631,13 @@
                                             srcset="https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30eaf9a6b4b2b3b8845222_Website%20Design-p-500.jpg 500w, https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30eaf9a6b4b2b3b8845222_Website%20Design-p-800.jpg 800w, https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30eaf9a6b4b2b3b8845222_Website%20Design.jpg 880w"
                                             class="services-image-wrapper-img services-card-services-image" /></a>
                                     <div class="services_card-info"><a href="/services/website-design"
-                                            class="services_card-title">Website Design</a>
-                                        <p class="services_card-description">Developing robust component libraries that
-                                            ensure visual consistency for global teams.</p>
+                                            class="services_card-title">Interactive Engineering</a>
+                                        <p class="services_card-description">Translating high-fidelity designs into pixel-perfect, accessible, and interactive component libraries.</p>
                                     </div>
                                     <div class="services_card-link"><a data="fade-in-0.2"
                                             href="/services/website-design" class="projects_card-link w-inline-block">
                                             <div class="projects_card-dot is-1"></div>
-                                            <p>Explore system</p>
+                                            <p>Explore codebase</p>
                                             <div class="projects_card-dot is-2"></div>
                                         </a></div>
                                 </div>
@@ -645,14 +655,13 @@
                                             srcset="https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30ea94d94ce26d7f1d9c59_Branding-p-500.jpg 500w, https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30ea94d94ce26d7f1d9c59_Branding-p-800.jpg 800w, https://cdn.prod.website-files.com/6a2a2ed2a5398c3a15c891c4/6a30ea94d94ce26d7f1d9c59_Branding.jpg 880w"
                                             class="services-image-wrapper-img services-card-services-image" /></a>
                                     <div class="services_card-info"><a href="/services/branding"
-                                            class="services_card-title">Branding</a>
-                                        <p class="services_card-description">Aligning business goals with user needs
-                                            through research, audits, and systematic mapping.</p>
+                                            class="services_card-title">Performance & Logic</a>
+                                        <p class="services_card-description">Optimizing load speeds, caching, bundle sizes, and connecting modern third-party API integrations.</p>
                                     </div>
                                     <div class="services_card-link"><a data="fade-in-0.2" href="/services/branding"
                                             class="projects_card-link w-inline-block">
                                             <div class="projects_card-dot is-1"></div>
-                                            <p>Learn process</p>
+                                            <p>Test speeds</p>
                                             <div class="projects_card-dot is-2"></div>
                                         </a></div>
                                 </div>
